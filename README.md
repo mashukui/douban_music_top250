@@ -193,7 +193,9 @@ def save_to_csv(csv_name):
 
 用户的支持将是我持续创作的最大动力！
 
-<img alt="收款码" src="https://github.com/user-attachments/assets/0dab2a08-d7e0-4cc7-af5d-bd197107fb2a" width="480">
+| 微信 (WeChat) | 支付宝 (Alipay) |
+|:---:|:---:|
+| <img src="static/skm_wechat.png" alt="微信收款码" width="200"> | <img src="static/skm_alipay.png" alt="支付宝收款码" width="200"> |
 
 ---
 
